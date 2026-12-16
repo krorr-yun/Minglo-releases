@@ -18,7 +18,7 @@
   <img src="docs/screen-translate.gif" alt="영어 웹페이지 위에 화면 번역 틀을 놓고 번역 버튼을 누르자 그 자리에 한국어 번역이 덮이는 모습" width="80%">
 </p>
 -->
-<p align="center">https://github.com/user-attachments/assets/f20e77ea-f152-4f1c-bc7d-52c1337b4e5b</p>
+<p align="center">https://github.com/user-attachments/assets/0a3e1bc3-47dc-4014-a8cc-fd8973d33a3d</p>
 
 <!--
 README 안에서 바로 재생되게 하려면 (GitHub 무료 계정은 영상 1개당 10MB까지)
